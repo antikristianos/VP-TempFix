@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Implementation-Title: VP-TempFix
+Implementation-Version: 0.1.0
+Implementation-Vendor: Antikristianos
+Created-By: 25.0.5.1 (Oracle Corporation)
+

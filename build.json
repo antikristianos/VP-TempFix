@@ -1,0 +1,54 @@
+{
+  "JavaRelease": 17,
+  "JarName": "VPTempFix.jar",
+  "AdditionalClasspath": [],
+  "Entries": [
+    {
+      "Path": "antikristianos/vptempfix/Adaptation$1$1.class",
+      "Size": 2123,
+      "Sha256": "BB5758269D6C61E49B7A6424C5E2C1186624AE3667328548D02DD01A07CB64CD"
+    },
+    {
+      "Path": "antikristianos/vptempfix/Adaptation$1.class",
+      "Size": 1056,
+      "Sha256": "AF5698585FD75FA890C493EF77589F20F369B3A1714B1DF384F930BE39036470"
+    },
+    {
+      "Path": "antikristianos/vptempfix/Adaptation.class",
+      "Size": 3155,
+      "Sha256": "7A788A720DBCAB1837FBC0A72A2AEF239618A938F7D5DF5A6E9FAEA9CA84BE76"
+    },
+    {
+      "Path": "antikristianos/vptempfix/Bootstrap$1.class",
+      "Size": 2429,
+      "Sha256": "E65A51D72E7FF64B18A6A91F6754606044260450145B0130EFA992C0BFD958E9"
+    },
+    {
+      "Path": "antikristianos/vptempfix/Bootstrap.class",
+      "Size": 7903,
+      "Sha256": "68E55C974323857948954469DAD4194E7DF8CC3C205B989E95556EC84E554805"
+    },
+    {
+      "Path": "antikristianos/vptempfix/Main.class",
+      "Size": 339,
+      "Sha256": "B3F72FB7B2972DB5D6FA966947A21C6E023F3543A9C11D44C2D4386115FA0690"
+    },
+    {
+      "Path": "antikristianos/vptempfix/PatchSelection.class",
+      "Size": 1165,
+      "Sha256": "D15442742640007ACBBDEA9504E1DB39426C89855FC022C76C4AEB0B2B77D8A2"
+    }
+  ],
+  "Dependencies": [
+    {
+      "Path": "projectzomboid.jar",
+      "Size": 68772781,
+      "Sha256": "99E9D7C5F055CA66DE6BDF8D415734B2DFA9B436FD17762DFD02763F3B5B98FC"
+    },
+    {
+      "Path": "ZombieBuddy.jar",
+      "Size": 12491689,
+      "Sha256": "F2490E1B72F12CFAE7EB7ADC3DCEA08F20F12AD8DDA4FB8C824631408DE3C180"
+    }
+  ]
+}
