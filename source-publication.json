@@ -3,16 +3,16 @@
   "Project": "B42-Workshop-WIP",
   "Repository": "antikristianos/VP-TempFix",
   "Branch": "wip",
-  "Tag": "wip-1.130",
-  "ModVersion": "0.1.0",
-  "CollectionVersion": "1.130",
+  "Tag": "wip-1.131",
+  "ModVersion": "0.1.1",
+  "CollectionVersion": "1.131",
   "WorkshopId": 3802764936,
   "WorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802764936",
-  "UploadManifestSha256": "EEE75A5F78DB566FA81C516111D7D9631DCD325BC8B1F4B7AC51C0FC7365911E",
+  "UploadManifestSha256": "C0CA28714F531AB6F6767D57BBE27517B07F2787BA1599D5A928C3BC02D71DD8",
   "Artifact": {
     "Path": "mods/VP-TempFix/42.23/media/java/client/VPTempFix.jar",
-    "Size": 11422,
-    "Sha256": "DD5932C0FC2564F96AE5D31ADF8C51857AB3673216D59C396A8FDCBFBFF5A0BA"
+    "Size": 14117,
+    "Sha256": "7B43DB60D67D6A4F954205268B7EDE387B9042B959BCD0C86BDC54C56EA130D8"
   },
   "AdditionalArtifacts": [],
   "Sources": [
@@ -24,17 +24,17 @@
     {
       "Path": "MANIFEST.MF",
       "Size": 172,
-      "Sha256": "321CCBEB41023A1123D627ACC5CA535553844B6B4877715A87871D225F374966"
+      "Sha256": "94449788D20CA701372A3F3E3BCAC736EFD39FAAC3C8D73C4BCA8C49E2B88503"
     },
     {
       "Path": "README.md",
       "Size": 1266,
-      "Sha256": "7F8ABC59BD94BEC3D331213D9CA8844D6ECEA863B0B25CCDACFFDEAF52B44663"
+      "Sha256": "4D061280A907D976279285462210D8543B31B6095EB87A3568474E15A97BDDAF"
     },
     {
       "Path": "build.json",
-      "Size": 1716,
-      "Sha256": "6E28F14A4AD39ED48739F871521785FB1635D04D036E5A122F43DB950102A6CB"
+      "Size": 2089,
+      "Sha256": "045454517C5E3530E751F2D3AF662D9978FF270C60905167CC0EC4E88151C955"
     },
     {
       "Path": "build.ps1",
@@ -43,23 +43,33 @@
     },
     {
       "Path": "runtime/42.23/mod.info",
-      "Size": 532,
-      "Sha256": "FE53626CE6B332155D7F965E39D99BE41F78C68B69E83F0EF1B0BA0992DD3AFD"
+      "Size": 553,
+      "Sha256": "02E4D585F40453EA990398C3E7D93050A150C4BFB9B6CE11EB823AF316A5D8FB"
     },
     {
       "Path": "src/antikristianos/vptempfix/Adaptation.java",
-      "Size": 3846,
-      "Sha256": "6D236F3AA90A7A073EADA9B9400067131DF2C27CD7F3B0D11077AA8F4499CCE1"
+      "Size": 4058,
+      "Sha256": "AA596094E10AB89A21A74AA01A6FE7B4A06A0FA177BD6D63B79DE866F8A9FF03"
     },
     {
       "Path": "src/antikristianos/vptempfix/Bootstrap.java",
-      "Size": 6966,
-      "Sha256": "D95E5CB2DEF78D69B969157751FB90D69A2011A886FA7FCB1A32B390167BFAE0"
+      "Size": 7899,
+      "Sha256": "ED05725926B893368B2A5B684078EA391F51531BF70A2BD19845214A0D4ED87F"
+    },
+    {
+      "Path": "src/antikristianos/vptempfix/BuildingEvents.java",
+      "Size": 1134,
+      "Sha256": "82BE7265F0097CC845EDC2CAEC45EB9F07BC6ACD5A6754AD5DBA267C8E2E1235"
     },
     {
       "Path": "src/antikristianos/vptempfix/Main.java",
       "Size": 151,
       "Sha256": "1F28CBC982EA36ACE9A47163223005B709B191C4B1B8B5ABA59493A405DE4A31"
+    },
+    {
+      "Path": "src/antikristianos/vptempfix/PatchBuildingEvents.java",
+      "Size": 778,
+      "Sha256": "7560F5DD03F19ED352F39FEF9792CF20697EAE7499A06FB607FF29B39350BA32"
     },
     {
       "Path": "src/antikristianos/vptempfix/PatchSelection.java",

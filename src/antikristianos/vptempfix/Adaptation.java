@@ -10,6 +10,7 @@ import net.bytebuddy.jar.asm.*;
 public final class Adaptation {
     public static final String ORIGINAL = "8d0d5a73227d3ba0724cab076f621435ebaed8ed2c73bfaf7d32a90b0a249e1f";
     public static final String GAME = "99e9d7c5f055ca66de6bdf8d415734b2dfa9b436fd17762dfd02763f3b5b98fc";
+    public static final String GAME_4 = "c01e7275185421bf7f772853fc33024b111f6dac51ff8d5fa7e2dfc02943cb16"; public static final String GAME_3 = "f795b127496e2c5800909a72aecd48f732d5f40cb0ed5246b03d32fdc31a16e7";
     public static final Map<String,String> INPUTS = Map.of(
         "viewpoint/platform/BuildPin", "9d7da3a5f66a7bcc32a095ed8fa3379ed64409e89b4e373959180a459d8a987f",
         "viewpoint/models/Characters", "d6897f27da3e78fd844025cb58331850880159356798883f3708d6d6f7118ec8",

@@ -17,18 +17,23 @@ public final class Bootstrap {
     private static boolean installed, loaded;
     private static ChooseGameInfo.Mod original;
     private static Object originalMaximum;
-    private static Path originalJar;
+    private static Path originalJar, buildingLua;
     private Bootstrap() {}
     public static boolean supported() {
         return verified && selected && !failed && zombie.core.Core.optionModsEnabled && !zombie.network.GameServer.server;
+    }
+    public static boolean buildingOrigin(se.krka.kahlua.vm.ChunkOrigin origin) {
+        return supported() && origin != null && "Viewpoint".equals(origin.modId())
+            && origin.filename() != null && buildingLua.equals(Path.of(origin.filename()).toAbsolutePath().normalize());
     }
     private static Field field(Class<?> owner, String name) throws ReflectiveOperationException {
         Field result = owner.getDeclaredField(name); result.setAccessible(true); return result;
     }
     private static synchronized void verify() throws Exception {
         Path game = Path.of(zombie.core.Core.class.getProtectionDomain().getCodeSource().getLocation().toURI());
-        if (!Adaptation.GAME.equals(Adaptation.hash(Files.readAllBytes(game))))
-            throw new IOException("Only exact Build 42.23 RC2 a394c913e1 is reviewed");
+        String gameHash = Adaptation.hash(Files.readAllBytes(game));
+        if (!Adaptation.GAME.equals(gameHash) && !Adaptation.GAME_3.equals(gameHash) && !Adaptation.GAME_4.equals(gameHash))
+            throw new IOException("Only reviewed exact Build 42.23 RC2/RC3/RC4 game archives are supported");
         String root = ZomboidFileSystem.instance.getModDir("Viewpoint");
         if (root == null) throw new IOException("Install official Workshop 3809306528 (Viewpoint 0.1.7), keep it disabled");
         ChooseGameInfo.Mod current = ChooseGameInfo.getModDetails("Viewpoint");
@@ -39,6 +44,11 @@ public final class Bootstrap {
         if (!Adaptation.ORIGINAL.equals(Adaptation.hash(Files.readAllBytes(currentJar))))
             throw new IOException("Unreviewed official Viewpoint archive");
         originalJar = currentJar;
+        Path lua = Path.of(current.getVersionDir(), "media/lua/client/Viewpoint_Build.lua").toRealPath();
+        if (!BuildingEvents.SOURCE.equals(Adaptation.hash(Files.readAllBytes(lua))))
+            throw new IOException("Unreviewed official Viewpoint building Lua");
+        if (verified && !lua.equals(buildingLua)) throw new IOException("Building Lua location changed; restart fully");
+        buildingLua = lua;
         if (current != original) {
             original = current;
             originalMaximum = field(ChooseGameInfo.Mod.class, "versionMax").get(original);
@@ -114,7 +124,8 @@ public final class Bootstrap {
                 if (!Boolean.TRUE.equals(load.invoke(null, originalJar, "viewpoint", Adaptation.ORIGINAL, main.get(null))))
                     throw new IOException("Official Viewpoint Java loading failed");
                 loaded = true;
-                System.out.println("[VP-TempFix] official Viewpoint 0.1.7 mounted for exact 42.23 RC2; original files unchanged");
+                System.out.println("[VP-TempFix] official Viewpoint 0.1.7 mounted for exact reviewed 42.23 "
+                    + zombie.core.Core.getGitRevisionString() + "; original files unchanged");
             }
         } catch (Exception | LinkageError error) {
             selected = false; failed = true;

@@ -1,7 +1,7 @@
 name=VP-TempFix
 id=VP-TempFix
-modversion=0.1.0
-description=Independent compatibility addon for official Viewpoint 0.1.7 on exact Build 42.23 RC2. Keep Workshop 3809306528 subscribed but Viewpoint disabled; enable VP-TempFix and restart fully. No Viewpoint files are included.
+modversion=0.1.1
+description=Independent compatibility addon for official Viewpoint 0.1.7 on the reviewed exact Build 42.23 RC2/RC3/RC4. Keep Workshop 3809306528 subscribed but Viewpoint disabled; enable VP-TempFix and restart fully. No Viewpoint files are included.
 author=Antikristianos
 icon=../common/icon.png
 versionMin=42.23.0

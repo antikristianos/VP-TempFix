@@ -6,32 +6,42 @@
     {
       "Path": "antikristianos/vptempfix/Adaptation$1$1.class",
       "Size": 2123,
-      "Sha256": "BB5758269D6C61E49B7A6424C5E2C1186624AE3667328548D02DD01A07CB64CD"
+      "Sha256": "FDA52715E212CB2532B320F3CE3ECAAB8C6F0424F38B766C139ABD4932629FEF"
     },
     {
       "Path": "antikristianos/vptempfix/Adaptation$1.class",
       "Size": 1056,
-      "Sha256": "AF5698585FD75FA890C493EF77589F20F369B3A1714B1DF384F930BE39036470"
+      "Sha256": "BD219975EA5381A13D16DE1A080127A41494DFD8030C426009C52BC961EA3F12"
     },
     {
       "Path": "antikristianos/vptempfix/Adaptation.class",
-      "Size": 3155,
-      "Sha256": "7A788A720DBCAB1837FBC0A72A2AEF239618A938F7D5DF5A6E9FAEA9CA84BE76"
+      "Size": 3345,
+      "Sha256": "EA53CD6E70853225D4CF3BADB8AD4FCAE9A4880C675E01CD6E347E7927FE5690"
     },
     {
       "Path": "antikristianos/vptempfix/Bootstrap$1.class",
       "Size": 2429,
-      "Sha256": "E65A51D72E7FF64B18A6A91F6754606044260450145B0130EFA992C0BFD958E9"
+      "Sha256": "6465A55B60B8AE4132F185DD458D28D968FE0A3DD810D6DD5681DB1EF956D98C"
     },
     {
       "Path": "antikristianos/vptempfix/Bootstrap.class",
-      "Size": 7903,
-      "Sha256": "68E55C974323857948954469DAD4194E7DF8CC3C205B989E95556EC84E554805"
+      "Size": 8906,
+      "Sha256": "803DB9315FB9CEE4916216C305FD27C2E49BD23E083176AF674F81CEBA45859F"
+    },
+    {
+      "Path": "antikristianos/vptempfix/BuildingEvents.class",
+      "Size": 1698,
+      "Sha256": "A045E449646634940CE63E2E0D08A47F93647BD6E5221341C296229B236E18EC"
     },
     {
       "Path": "antikristianos/vptempfix/Main.class",
       "Size": 339,
       "Sha256": "B3F72FB7B2972DB5D6FA966947A21C6E023F3543A9C11D44C2D4386115FA0690"
+    },
+    {
+      "Path": "antikristianos/vptempfix/PatchBuildingEvents.class",
+      "Size": 1365,
+      "Sha256": "145E4201D1800CD2E937DA090609E1DB1D8DEA0B159F75BAC766B582508FD694"
     },
     {
       "Path": "antikristianos/vptempfix/PatchSelection.class",
@@ -42,8 +52,8 @@
   "Dependencies": [
     {
       "Path": "projectzomboid.jar",
-      "Size": 68772781,
-      "Sha256": "99E9D7C5F055CA66DE6BDF8D415734B2DFA9B436FD17762DFD02763F3B5B98FC"
+      "Size": 68781050,
+      "Sha256": "C01E7275185421BF7F772853FC33024B111F6DAC51FF8D5FA7E2DFC02943CB16"
     },
     {
       "Path": "ZombieBuddy.jar",
