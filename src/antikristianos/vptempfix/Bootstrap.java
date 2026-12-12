@@ -30,14 +30,12 @@ public final class Bootstrap {
         Field result = owner.getDeclaredField(name); result.setAccessible(true); return result;
     }
     private static synchronized void verify() throws Exception {
-        Path game = Path.of(zombie.core.Core.class.getProtectionDomain().getCodeSource().getLocation().toURI());
-        String gameHash = Adaptation.hash(Files.readAllBytes(game));
-        if (!Adaptation.GAME.equals(gameHash) && !Adaptation.GAME_3.equals(gameHash) && !Adaptation.GAME_4.equals(gameHash))
-            throw new IOException("Only reviewed exact Build 42.23 RC2/RC3/RC4 game archives are supported");
-        String root = ZomboidFileSystem.instance.getModDir("Viewpoint");
-        if (root == null) throw new IOException("Install official Workshop 3809306528 (Viewpoint 0.1.7), keep it disabled");
+        if (!Adaptation.supportsVersion(zombie.core.Core.getInstance().getGameVersion()))
+            throw new IOException("Build 42.23 required");
+        // A world reload empties the directory cache before this load hook runs.
         ChooseGameInfo.Mod current = ChooseGameInfo.getModDetails("Viewpoint");
-        if (current == null || !"0.1.7".equals(current.getModVersion()))
+        if (current == null) throw new IOException("Install official Workshop 3809306528 (Viewpoint 0.1.7), keep it disabled");
+        if (!"Viewpoint".equals(current.getId()) || !"0.1.7".equals(current.getModVersion()))
             throw new IOException("Official Viewpoint 0.1.7 metadata required");
         Path currentJar = Path.of(current.getVersionDir(), "media/java/client/Viewpoint.jar").toRealPath();
         if (verified && !currentJar.equals(originalJar)) throw new IOException("Original location changed; restart fully");
@@ -124,7 +122,7 @@ public final class Bootstrap {
                 if (!Boolean.TRUE.equals(load.invoke(null, originalJar, "viewpoint", Adaptation.ORIGINAL, main.get(null))))
                     throw new IOException("Official Viewpoint Java loading failed");
                 loaded = true;
-                System.out.println("[VP-TempFix] official Viewpoint 0.1.7 mounted for exact reviewed 42.23 "
+                System.out.println("[VP-TempFix] official Viewpoint 0.1.7 mounted for Build 42.23 "
                     + zombie.core.Core.getGitRevisionString() + "; original files unchanged");
             }
         } catch (Exception | LinkageError error) {
